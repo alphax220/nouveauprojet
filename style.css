@@ -1,0 +1,600 @@
+a{
+    text-decoration: none;
+    margin-left: 10px;
+    color: black;
+   
+}
+
+
+a:checked
+{
+    color: black;
+}
+
+.navparent
+{
+
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    
+}
+
+.navbar
+{
+    color: black;
+    font-weight: bold;
+    width: 250px;
+    height: 40px;
+    
+    
+}
+
+.navbar:hover
+{
+    background-color: #f6dccd;
+    width: 250px;
+    height: 40px;
+    border-radius: 5px;
+    
+}
+
+
+.imagenav
+{
+    margin-left: 20px;
+    vertical-align: middle;
+    background-color: orange;
+    border-radius: 30px;
+}
+
+
+.logo
+{
+    position: relative;
+    right: -30px;
+    width:120px;
+    height: 120px;
+    padding: 12px;
+}
+
+hr
+{
+    position: relative;
+    right: -140px;
+    top: -170px;
+    width: 1px;
+    height: 850px;
+    background-color: orange;
+}
+
+.dashboard
+{
+    background-color: #cfcbcb82;
+    position: absolute;
+    top: 40px;
+    right: 0px;
+    width: 80%;
+    
+}
+
+.inputsearch
+{
+    position: absolute;
+    top: 10px;
+    right: 900px;
+    
+    
+}
+span
+{
+    position: relative;
+    right: 165px;
+
+}
+
+.search
+{
+    background-color: #d1d1d1;
+    border-radius: 20px;
+    height: 20px;
+}
+
+.global
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 10px;
+    gap: 20px;
+}
+
+.boxorange
+{
+    background-color: orange;
+    height: 80px;
+    width: 240px;
+    vertical-align: middle;
+    border-radius: 10px;
+    padding: 12px;
+   
+}
+
+.databox
+{
+    display: inline-block;
+    padding: 10px;
+    list-style-type: none;
+    font-weight: bold;
+    color: white;
+}
+
+.imagbox
+{
+    margin-top: 12px;
+    margin-left: 5px;
+    width: 40px;
+    vertical-align: top;
+    background-color: white;
+    padding: 10px;
+    border-radius: 40px;
+}
+
+.data
+{
+    font-size:x-large;
+}
+
+.data2
+{
+    font-size:small;
+}
+
+.data3
+{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  color: black;
+}
+
+.point
+{
+    font-weight: bold;
+    text-align: end;
+    margin-right: 20px;
+}
+
+.box1
+{
+    
+    background-color: white;
+    flex: 1;
+    text-align: center;
+    border-radius: 10px;
+    height: 410px;
+    
+}
+
+
+.global2
+{
+    display: flex;
+    margin: 10px;
+    gap: 12px;
+}
+
+
+
+.barre
+{
+
+    height: 60px;
+    border: 1px dashed black;
+}
+
+.data3n
+{
+    font-size:x-large;
+    color: black;
+}
+
+.data32n
+{
+    font-size:small;
+    color: black;
+}
+
+
+.chart-container {
+      width: 795px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .chart-title {
+        display: inline;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .chart {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      height: 310px;
+      border-left: 2px solid #ddd;
+      border-bottom: 2px solid #ddd;
+      padding: 0 10px;
+    }
+
+    .bar {
+      width: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      border-radius: 6px 6px 6px 6px;
+      overflow: hidden;
+    }
+
+ 
+    .presence {
+      background: #2d9c89; 
+    }
+    .retard {
+      background: #b3e6dc; 
+    }
+    .absence {
+      background: #e67e22;
+    }
+
+    .label {
+      text-align: center;
+      margin-top: 8px;
+      font-size: 14px;
+      color: #555;
+    }
+
+.aout
+{
+    font-weight: bold;
+}
+
+.titlestat
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.item
+{
+    flex: 1;
+}
+
+.legend
+{
+    display: inline-block;
+    vertical-align: middle;
+    margin: 5px;
+    width: 15px;
+    height: 15px;
+    background-color: seagreen;
+}
+.legend2
+{
+     display: inline-block;
+    vertical-align: middle;
+    margin: 5px;
+   width: 15px;
+    height: 15px;
+    background-color: skyblue;
+}
+.legend3
+{
+   display: inline-block;
+    vertical-align: middle;
+    margin: 5px;
+    width: 15px;
+    height: 15px;
+    background-color: orange;
+}
+
+#selection
+{
+    margin-left: 20px;
+    background-color: rgba(156, 154, 154, 0.894);
+    border: 0px none;
+    padding: 15px;
+    height: 20px;
+}
+
+
+/* Dernier dahsboard*/
+
+ .card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 230px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+ }
+
+  .card .icon {
+    width: 30px;
+    height: 30px;
+    background-color: #d99132;
+    border-radius: 50%;
+    display: inline-block;
+    margin-bottom: 10px;
+  }
+
+
+
+  .card .label {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 15px;
+    display: inline;
+  }
+
+  .circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: conic-gradient(
+      #d99132 0% 35%,  
+      #377d7f 35% 100% 
+    );
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .circle::before {
+    content: " ♀ 35%";
+    position: absolute;
+    top: 5px;
+    left: 70px;
+    background: #fff;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-size: 12px;
+    display: inline-block;
+  }
+
+  .circle::after {
+    content: " ♂ 65%";
+    position: absolute;
+    bottom: 10px;
+    right: 70px;
+    background: #fff;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-size: 12px;
+    display: inline-block;
+  }
+
+  .stats
+  {
+   display: flex;
+   list-style: none;
+   flex-direction: row;
+   justify-content: space-around;
+   vertical-align: middle;
+   font-weight: bold;
+  }
+
+  .imageuser
+  {
+    margin-left: 20px;
+   vertical-align: bottom;
+    padding: 10px;
+    background-color: orange;
+    border-radius: 30px;
+  }
+
+  .datastat
+  {
+    position: relative;
+    right: 80px;
+    top: -20px;
+    vertical-align: middle;
+  }
+
+  /*DERNIER DAHSBOARD PESO*/
+  .chart-container2
+  {
+    display: flex;
+    flex-direction: column;
+    align-items: center;  
+   width: 75%;
+    background-color: white;
+    height: 300px;
+    border-radius: 10px;
+  }
+
+.logo
+{
+    width: 85px;
+    height: 85px;
+}
+
+.chart3
+{
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+    justify-content: space-around;
+    width: 80%;
+}
+
+.Ico1
+{
+    display: flex;
+    flex-direction: column;
+     width: 120px;
+    height: 120px;
+    text-align: center;
+    border-radius: 50%;
+    font-size: small;
+}
+
+.Ico2
+{
+  display: flex;
+    flex-direction: column;
+     width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    font-size: small;
+}
+
+.imagprofil
+{
+    width: 90px;
+    height: 100px;
+}
+
+
+.donnee
+{
+    list-style-type:none;
+    text-align: center;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+
+}
+
+.textorange
+{
+    margin: 12px;
+    width: 130px;
+    background-color: orange;
+}
+
+.circlelast
+{
+    width: 100px;
+    content: "56%";
+    height: 100px;
+    border-radius: 50%;
+    background: conic-gradient(
+      #d99132 0% 56%,  
+      #377d7f 35% 100% 
+    );
+   
+}
+
+
+  .circlelast2
+{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: conic-gradient(  
+      #377d7f 100% 
+    );
+  
+}
+
+
+
+
+.Ico5
+{
+  position: relative;
+  top: 90px;
+  right: 30px;
+  text-align: center;
+  font-size: small;
+}
+
+.Ico6
+{
+   position: relative;
+  top: 0px;
+  right: 30px;
+  text-align: center;
+  
+}
+
+.boxdata
+{
+  text-align: center;
+  position: relative;
+  right:-840px;
+  top: 610px;
+  z-index: 2;
+  width: 50px;
+  height: 20px;
+  background-color: white;
+  color: steelblue;
+  border-radius: 10px;
+  font-weight: bold;
+  padding: 1px;
+}
+
+.boxdata2
+{
+   text-align: center;
+   font-size: large;
+  position: relative;
+  right: -670px;
+  z-index: 2;
+  top: 590px;
+  width: 50px;
+  height: 20px;
+  background-color: white;
+  color: steelblue;
+  border-radius: 10px;
+  font-weight: bold;
+
+}
+
+.profilnims
+{
+  width: 40px;
+  height: 40px;
+  z-index: 3;
+  position: relative;
+  top: -105px;
+  right: -1050px;
+  border-radius: 50px;
+}
+
+.datanims
+{
+  font-size: small;
+  list-style-type:none;
+  width: 40px;
+  height: 40px;
+  z-index: 3;
+  position: relative;
+  top: -50px;
+  right: -965px;
+  border-radius: 50px;
+  font-weight: bold;
+}
+
+.man
+{
+  font-size:smaller;
+  font-weight: normal;
+}
+
+.not
+{
+  width: 20px;
+  height: 20px;
+  width: 30px;
+  height: 30px;
+  z-index: 3;
+  position: absolute;
+  top: -5px;
+  right:-770px;
+}
